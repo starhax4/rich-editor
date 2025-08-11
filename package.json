@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "electron-dev": "electron ./electron/main.js",
+    "electron-build": "npm run build && electron-builder"
   },
   "dependencies": {
     "@lexical/file": "^0.34.0",
